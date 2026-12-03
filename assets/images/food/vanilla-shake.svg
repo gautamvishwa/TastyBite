@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Vanilla Shake">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Straw -->
+  <path d="M452 92 L412 268" stroke="#DC2626" stroke-width="14" stroke-linecap="round"/>
+  <path d="M452 92 L470 84" stroke="#DC2626" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Glass -->
+  <path d="M310 190 H500 L470 442 H340 Z" fill="#FFFFFF" opacity="0.55" stroke="#EA580C" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M322 236 H488 L464 436 H346 Z" fill="#FEF3C7"/>
+  <path d="M322 236 H488 L482 284 H328 Z" fill="#FFFFFF"/>
+  <!-- whipped cream -->
+  <path d="M316 196 q16 -44 56 -30 q20 -38 54 -12 q34 -26 56 12 q34 -8 20 30 Z" fill="#FFFFFF" stroke="#FED7AA" stroke-width="5"/>
+  <circle cx="400" cy="146" r="12" fill="#DC2626"/>
+  <!-- vanilla specks -->
+  <g fill="#D97706" opacity="0.5"><circle cx="372" cy="330" r="4"/><circle cx="418" cy="364" r="4"/><circle cx="390" cy="400" r="4"/><circle cx="446" cy="324" r="4"/></g>
+  <!-- glass shine -->
+  <path d="M334 250 L356 424" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="400" cy="446" rx="66" ry="12" fill="#DCF5DC" opacity="0.6"/>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">VANILLA SHAKE</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

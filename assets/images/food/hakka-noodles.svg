@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Hakka Noodles">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Chopsticks -->
+  <g stroke="#92400E" stroke-width="9" stroke-linecap="round">
+    <line x1="520" y1="100" x2="430" y2="250"/>
+    <line x1="548" y1="112" x2="456" y2="254"/>
+  </g>
+
+  <!-- Bowl -->
+  <path d="M180 246 Q400 474 620 246 Z" fill="#FFFFFF" stroke="#EA580C" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="400" cy="248" rx="220" ry="58" fill="#FFF7ED" stroke="#EA580C" stroke-width="9"/>
+  <ellipse cx="400" cy="248" rx="196" ry="44" fill="#FCD34D"/>
+
+  <!-- Noodles -->
+  <g fill="none" stroke="#F59E0B" stroke-width="11" stroke-linecap="round">
+    <path d="M246 246 q26 -42 68 -14 q34 24 66 -8"/>
+    <path d="M300 268 q32 -38 74 -10 q34 22 66 -8"/>
+    <path d="M382 238 q30 -36 70 -8 q30 20 60 -10"/>
+    <path d="M236 274 q26 -26 56 -6"/>
+  </g>
+  <!-- Veggies -->
+  <g fill="#16A34A"><rect x="300" y="216" width="24" height="8" rx="4" transform="rotate(-25 300 216)"/><rect x="440" y="220" width="24" height="8" rx="4" transform="rotate(20 440 220)"/><rect x="370" y="264" width="22" height="8" rx="4" transform="rotate(-15 370 264)"/></g>
+  <g fill="#DC2626"><circle cx="350" cy="234" r="6"/><circle cx="492" cy="256" r="6"/></g>
+  <g fill="#F97316"><circle cx="270" cy="258" r="6"/><circle cx="414" cy="252" r="6"/></g>
+  <path d="M196 248 Q400 460 604 248" fill="none" stroke="#F97316" stroke-width="4" opacity="0.35"/>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">HAKKA NOODLES</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

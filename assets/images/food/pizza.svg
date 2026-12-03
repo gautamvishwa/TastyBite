@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Pizza">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="472" rx="198" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Whole pizza -->
+  <circle cx="400" cy="278" r="184" fill="#FDBA74" stroke="#EA580C" stroke-width="10"/>
+  <circle cx="400" cy="278" r="156" fill="#FDE68A" stroke="#F59E0B" stroke-width="5"/>
+  <g stroke="#F59E0B" stroke-width="5" opacity="0.7">
+    <line x1="400" y1="278" x2="400" y2="122"/>
+    <line x1="400" y1="278" x2="538" y2="200"/>
+    <line x1="400" y1="278" x2="538" y2="356"/>
+    <line x1="400" y1="278" x2="400" y2="434"/>
+    <line x1="400" y1="278" x2="262" y2="356"/>
+    <line x1="400" y1="278" x2="262" y2="200"/>
+  </g>
+  <g fill="#DC2626">
+    <circle cx="342" cy="190" r="17"/><circle cx="450" cy="176" r="15"/>
+    <circle cx="500" cy="252" r="18"/><circle cx="466" cy="342" r="16"/>
+    <circle cx="352" cy="368" r="18"/><circle cx="280" cy="278" r="16"/>
+    <circle cx="400" cy="272" r="15"/>
+  </g>
+  <g fill="#16A34A">
+    <circle cx="382" cy="222" r="7"/><circle cx="440" cy="300" r="7"/>
+    <circle cx="316" cy="312" r="7"/><circle cx="410" cy="378" r="7"/>
+  </g>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">PIZZA</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

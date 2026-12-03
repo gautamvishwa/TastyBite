@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Veg Burger">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="470" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <g transform="translate(240 150)">
+    <!-- top bun -->
+    <path d="M10 92 Q160 12 310 92 Z" fill="#F97316" stroke="#EA580C" stroke-width="7"/>
+    <path d="M10 92 Q160 12 310 92" fill="none" stroke="#FB923C" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+    <g fill="#FFF7ED">
+      <ellipse cx="110" cy="72" rx="8" ry="4"/><ellipse cx="160" cy="58" rx="8" ry="4"/>
+      <ellipse cx="210" cy="70" rx="8" ry="4"/><ellipse cx="140" cy="84" rx="6" ry="3"/>
+      <ellipse cx="190" cy="82" rx="6" ry="3"/>
+    </g>
+    <!-- lettuce -->
+    <path d="M6 92 q20 -18 40 0 q20 -18 40 0 q20 -18 40 0 q20 -18 40 0 q20 -18 40 0 q20 -18 40 0 q20 -18 40 0 l0 18 l-320 0 Z" fill="#16A34A"/>
+    <!-- tomato -->
+    <rect x="10" y="108" width="300" height="16" rx="8" fill="#DC2626"/>
+    <!-- cheese -->
+    <path d="M12 124 H308 L292 150 H28 Z" fill="#FBBF24"/>
+    <!-- veg patty -->
+    <rect x="12" y="146" width="296" height="34" rx="14" fill="#65A30D" stroke="#4D7C0F" stroke-width="4"/>
+    <g fill="#16A34A"><circle cx="70" cy="163" r="6"/><circle cx="150" cy="163" r="6"/><circle cx="230" cy="163" r="6"/></g>
+    <!-- bottom bun -->
+    <path d="M14 180 Q160 214 306 180 L300 208 Q160 240 20 208 Z" fill="#FB923C" stroke="#EA580C" stroke-width="6"/>
+  </g>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">VEG BURGER</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

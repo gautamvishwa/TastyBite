@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Burgers category">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="276" r="212" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="470" rx="180" ry="22" fill="#FED7AA" opacity="0.6"/>
+  <g transform="translate(400 250)">
+    <path d="M-150 -20 Q0 -150 150 -20 Z" fill="#F97316" stroke="#EA580C" stroke-width="10"/>
+    <g fill="#FFF7ED"><ellipse cx="-60" cy="-50" rx="9" ry="4"/><ellipse cx="0" cy="-72" rx="9" ry="4"/><ellipse cx="60" cy="-50" rx="9" ry="4"/></g>
+    <path d="M-156 -16 q28 -26 52 0 q28 -26 52 0 q28 -26 52 0 q28 -26 52 0 l0 22 l-208 0 Z" fill="#16A34A"/>
+    <rect x="-150" y="6" width="300" height="18" rx="9" fill="#DC2626"/>
+    <path d="M-152 24 H152 L138 50 H-138 Z" fill="#FBBF24"/>
+    <rect x="-150" y="48" width="300" height="44" rx="16" fill="#92400E" stroke="#78350F" stroke-width="6"/>
+    <path d="M-148 92 Q0 134 148 92 L142 122 Q0 158 -142 122 Z" fill="#FB923C" stroke="#EA580C" stroke-width="8"/>
+  </g>
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700" fill="#171717">BURGERS</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

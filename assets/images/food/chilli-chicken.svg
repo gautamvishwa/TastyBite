@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Chilli Chicken">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Plate -->
+  <ellipse cx="400" cy="300" rx="230" ry="128" fill="#FFFFFF" stroke="#EA580C" stroke-width="8"/>
+  <ellipse cx="400" cy="300" rx="196" ry="102" fill="#FFFBF5" stroke="#FFEDD5" stroke-width="6"/>
+
+  <!-- Sauce pool -->
+  <ellipse cx="400" cy="312" rx="158" ry="74" fill="#DC2626" opacity="0.85"/>
+
+  <!-- Chicken pieces -->
+  <g fill="#92400E" stroke="#78350F" stroke-width="4">
+    <rect x="286" y="258" width="76" height="58" rx="18" transform="rotate(-12 286 258)"/>
+    <rect x="392" y="240" width="78" height="60" rx="18" transform="rotate(9 392 240)"/>
+    <rect x="350" y="316" width="82" height="56" rx="18" transform="rotate(-6 350 316)"/>
+    <rect x="452" y="308" width="64" height="50" rx="16" transform="rotate(14 452 308)"/>
+    <rect x="250" y="330" width="62" height="48" rx="16" transform="rotate(16 250 330)"/>
+  </g>
+  <!-- Peppers & onions -->
+  <g fill="#16A34A"><path d="M330 220 q18 -14 30 2 q-16 12 -30 -2Z"/><path d="M474 264 q18 -14 30 2 q-16 12 -30 -2Z"/><path d="M292 296 q18 -14 30 2 q-16 12 -30 -2Z"/></g>
+  <g fill="none" stroke="#F97316" stroke-width="6" stroke-linecap="round">
+    <path d="M360 234 q16 -10 30 2"/><path d="M420 338 q16 -10 30 2"/>
+  </g>
+  <!-- Red chillies -->
+  <g fill="#DC2626"><path d="M508 220 q34 -10 44 24 q-34 4 -44 -24Z"/><path d="M252 232 q-30 -6 -38 26 q30 2 38 -26Z"/></g>
+  <g fill="#16A34A"><rect x="540" y="214" width="16" height="6" rx="3" transform="rotate(-30 540 214)"/><rect x="216" y="228" width="16" height="6" rx="3" transform="rotate(30 216 228)"/></g>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">CHILLI CHICKEN</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

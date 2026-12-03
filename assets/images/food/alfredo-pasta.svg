@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Alfredo Pasta">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Fork -->
+  <g transform="translate(596 116) rotate(22)" fill="#A3A3A3">
+    <rect x="18" y="0" width="8" height="180" rx="4"/>
+    <rect x="2" y="0" width="8" height="46" rx="4"/><rect x="16" y="0" width="8" height="46" rx="4"/>
+    <rect x="30" y="0" width="8" height="46" rx="4"/><rect x="44" y="0" width="8" height="46" rx="4"/>
+  </g>
+
+  <!-- Bowl -->
+  <path d="M190 250 Q400 470 610 250 Z" fill="#FFFFFF" stroke="#EA580C" stroke-width="9" stroke-linejoin="round"/>
+  <ellipse cx="400" cy="252" rx="210" ry="56" fill="#FFF7ED" stroke="#EA580C" stroke-width="9"/>
+  <ellipse cx="400" cy="252" rx="186" ry="42" fill="#FEF3C7"/>
+
+  <!-- Creamy pasta swirls -->
+  <g fill="none" stroke="#FBBF24" stroke-width="14" stroke-linecap="round">
+    <path d="M270 248 q30 -34 70 -12 q34 20 60 -6"/>
+    <path d="M330 268 q34 -30 74 -8 q30 18 62 -10"/>
+    <path d="M404 240 q30 -28 66 -6 q26 16 54 -8"/>
+    <path d="M258 272 q28 -22 56 -4"/>
+  </g>
+  <g fill="none" stroke="#FDE68A" stroke-width="7" stroke-linecap="round">
+    <path d="M292 234 q30 -24 62 -6"/><path d="M386 258 q34 -22 68 -4"/>
+  </g>
+  <!-- Parsley & Parmesan -->
+  <g fill="#16A34A"><circle cx="320" cy="222" r="6"/><circle cx="430" cy="228" r="6"/><circle cx="490" cy="266" r="5"/></g>
+  <g fill="#FFFFFF"><circle cx="360" cy="250" r="4"/><circle cx="456" cy="244" r="4"/><circle cx="288" cy="262" r="4"/></g>
+  <!-- rim highlight -->
+  <path d="M206 250 Q400 456 594 250" fill="none" stroke="#F97316" stroke-width="4" opacity="0.35"/>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#171717">ALFREDO PASTA</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

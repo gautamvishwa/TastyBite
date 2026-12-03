@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Chocolate Brownie">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Plate -->
+  <ellipse cx="400" cy="320" rx="230" ry="116" fill="#FFFFFF" stroke="#EA580C" stroke-width="8"/>
+  <ellipse cx="400" cy="320" rx="198" ry="92" fill="#FFFBF5" stroke="#FFEDD5" stroke-width="6"/>
+
+  <!-- Brownie stack -->
+  <g transform="rotate(-4 400 290)">
+    <rect x="252" y="244" width="180" height="126" rx="16" fill="#78350F" stroke="#451A03" stroke-width="6"/>
+    <rect x="366" y="222" width="180" height="126" rx="16" fill="#92400E" stroke="#451A03" stroke-width="6"/>
+    <rect x="310" y="300" width="180" height="120" rx="16" fill="#7C2D12" stroke="#451A03" stroke-width="6"/>
+    <!-- chocolate glaze -->
+    <path d="M366 222 H546 V248 q-30 20 -58 4 q-30 -16 -58 4 q-28 18 -58 -2 v-32 Z" fill="#451A03"/>
+    <path d="M310 300 H490 V326 q-30 20 -58 4 q-30 -16 -58 4 q-28 18 -58 -2 v-32 Z" fill="#451A03" opacity="0.85"/>
+    <!-- chips -->
+    <g fill="#FCD34D"><circle cx="300" cy="292" r="7"/><circle cx="392" cy="274" r="6"/><circle cx="452" cy="352" r="7"/><circle cx="356" cy="370" r="6"/><circle cx="500" cy="262" r="6"/></g>
+  </g>
+
+  <!-- Drizzle -->
+  <path d="M236 368 q34 26 68 4 q34 -22 70 4 q34 24 70 -2 q34 -24 70 4" fill="none" stroke="#451A03" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Cherry -->
+  <circle cx="548" cy="196" r="18" fill="#DC2626" stroke="#B91C1C" stroke-width="4"/>
+  <path d="M548 178 q16 -24 32 -18" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#171717">CHOCOLATE BROWNIE</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Weekend Feast — 20 percent off promotion">
+  <defs>
+    <clipPath id="offerPlate"><circle cx="945" cy="200" r="150"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="400" fill="#F97316"/>
+  <circle cx="120" cy="-40" r="180" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="430" cy="430" r="150" fill="#FFFFFF" opacity="0.07"/>
+  <circle cx="1120" cy="360" r="120" fill="#FFFFFF" opacity="0.08"/>
+
+  <!-- Left copy -->
+  <text x="90" y="120" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="6" fill="#FFEDD5">WEEKEND FEAST</text>
+  <text x="84" y="240" font-family="Poppins, Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="-4" fill="#FFFFFF">20% OFF</text>
+  <text x="90" y="296" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="500" fill="#FFF7ED">On all orders above ₹499</text>
+  <rect x="90" y="326" width="210" height="46" rx="23" fill="#FFF7ED"/>
+  <text x="195" y="356" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#EA580C">ORDER NOW</text>
+
+  <!-- Right food plate -->
+  <circle cx="945" cy="200" r="164" fill="#EA580C" opacity="0.5"/>
+  <circle cx="945" cy="200" r="150" fill="#FFF7ED" stroke="#FFFFFF" stroke-width="5"/>
+  <g clip-path="url(#offerPlate)">
+    <!-- Pizza slice -->
+    <g transform="translate(1000 92) rotate(16)">
+      <path d="M0 0 L110 6 L55 108 Z" fill="#FDBA74" stroke="#EA580C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-4 -2 L114 4" stroke="#EA580C" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="48" cy="46" r="9" fill="#DC2626"/>
+      <circle cx="74" cy="40" r="8" fill="#DC2626"/>
+      <circle cx="55" cy="78" r="7" fill="#DC2626"/>
+    </g>
+    <!-- Burger -->
+    <g transform="translate(842 150)">
+      <path d="M8 78 Q84 22 160 78 Z" fill="#F97316"/>
+      <rect x="6" y="78" width="156" height="12" rx="6" fill="#16A34A"/>
+      <rect x="8" y="90" width="152" height="18" rx="7" fill="#7C2D12"/>
+      <rect x="10" y="108" width="148" height="8" rx="4" fill="#F59E0B"/>
+      <path d="M12 116 Q84 146 156 116 L152 134 Q84 158 16 134 Z" fill="#FB923C"/>
+      <ellipse cx="60" cy="64" rx="5" ry="3" fill="#FFF7ED"/>
+      <ellipse cx="88" cy="58" rx="5" ry="3" fill="#FFF7ED"/>
+    </g>
+    <!-- Drink -->
+    <g transform="translate(1030 250)">
+      <path d="M0 0 H54 L46 78 H8 Z" fill="#FFFFFF" stroke="#EA580C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M6 24 H50 L46 78 H8 Z" fill="#7C2D12"/>
+      <rect x="26" y="-30" width="7" height="40" rx="3" fill="#FFF7ED" transform="rotate(12 26 -30)"/>
+    </g>
+  </g>
+</svg>

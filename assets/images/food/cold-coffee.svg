@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Cold Coffee">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <circle cx="400" cy="280" r="222" fill="#FFEDD5"/>
+  <ellipse cx="400" cy="474" rx="196" ry="24" fill="#FED7AA" opacity="0.6"/>
+
+  <!-- Straw -->
+  <path d="M456 86 L416 270" stroke="#EA580C" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Glass -->
+  <path d="M304 184 H504 L472 446 H336 Z" fill="#FFFFFF" opacity="0.5" stroke="#EA580C" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M316 226 H492 L468 440 H340 Z" fill="#92400E"/>
+  <path d="M316 226 H492 L486 272 H322 Z" fill="#F5F5F5" opacity="0.85"/>
+  <!-- Ice cubes -->
+  <g fill="#FFFFFF" opacity="0.75" stroke="#FED7AA" stroke-width="3">
+    <rect x="344" y="270" width="52" height="48" rx="10" transform="rotate(-12 344 270)"/>
+    <rect x="416" y="292" width="50" height="46" rx="10" transform="rotate(14 416 292)"/>
+    <rect x="356" y="344" width="46" height="44" rx="10" transform="rotate(8 356 344)"/>
+  </g>
+  <!-- Coffee foam -->
+  <ellipse cx="404" cy="230" rx="86" ry="18" fill="#FCD9A8"/>
+  <!-- shine -->
+  <path d="M330 288 L352 430" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.5"/>
+  <!-- coffee beans -->
+  <g transform="translate(548 360)">
+    <ellipse cx="0" cy="0" rx="16" ry="11" fill="#78350F" transform="rotate(-30)"/>
+    <path d="M-8 -6 q8 6 16 12" stroke="#451A03" stroke-width="2" fill="none"/>
+    <ellipse cx="34" cy="24" rx="14" ry="10" fill="#92400E" transform="rotate(20 34 24)"/>
+  </g>
+
+  <text x="400" y="552" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#171717">COLD COFFEE</text>
+  <text x="400" y="582" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="15" letter-spacing="3" fill="#737373">TASTYBITE</text>
+</svg>
